@@ -1,0 +1,30 @@
+<div class="dialog-container">
+  <h2 mat-dialog-title>{{ titulo }}</h2>
+  
+  <div mat-dialog-content>
+    <mat-form-field appearance="outline" class="full-width">
+      <mat-label>Nombre</mat-label>
+      <input matInput [(ngModel)]="alumno.name" placeholder="Ej: Juan Pérez">
+    </mat-form-field>
+
+    <mat-form-field appearance="outline" class="full-width">
+      <mat-label>Edad</mat-label>
+      <input matInput type="number" [(ngModel)]="alumno.age" placeholder="Ej: 20">
+    </mat-form-field>
+
+    <mat-form-field appearance="outline" class="full-width">
+      <mat-label>Correo electrónico</mat-label>
+      <input matInput type="email" [(ngModel)]="alumno.email" placeholder="ejemplo@correo.com">
+    </mat-form-field>
+
+    <mat-form-field appearance="outline" class="full-width">
+      <mat-label>Teléfono</mat-label>
+      <input matInput type="tel" [(ngModel)]="alumno.phone" placeholder="555-1234">
+    </mat-form-field>
+  </div>
+
+  <div mat-dialog-actions align="end" class="dialog-actions">
+    <button mat-button (click)="cancelar()">Cancelar</button>
+    <button mat-raised-button color="primary" (click)="guardar()">Guardar</button>
+  </div>
+</div>

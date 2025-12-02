@@ -1,0 +1,114 @@
+:host {
+  display: block;
+  padding: 20px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  min-height: 100vh;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.container {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+h1 {
+  color: white;
+  text-align: center;
+  font-size: 32px;
+  margin-bottom: 30px;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.header-actions {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 20px;
+  gap: 10px;
+}
+
+.btn-agregar {
+  background: linear-gradient(135deg, #57c045 0%, #764ba2 100%);
+  color: rgb(0, 0, 0);
+  font-weight: 600;
+  padding: 10px 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 15px rgba(102, 126, 234, 0.4);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.btn-agregar:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(203, 234, 102, 0.6);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: rgb(58, 145, 175);
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+th {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 18px;
+  text-align: left;
+  font-weight: 600;
+  font-size: 14px;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+}
+
+td {
+  padding: 15px 18px;
+  border-bottom: 1px solid #e0e0e0;
+  color: #000000;
+  font-size: 15px;
+  font-weight: 500;
+}
+
+tr:hover {
+  background-color: #f5f5f5;
+  transition: background-color 0.3s ease;
+}
+
+tr:last-child td {
+  border-bottom: none;
+}
+
+tbody tr:nth-child(odd) {
+  background-color: #fafafa;
+}
+
+tbody tr:nth-child(even) {
+  background-color: #ffffff;
+}
+
+.mat-elevation-z8 {
+  border-radius: 12px;
+}
+
+.btn-editar,
+.btn-eliminar {
+  cursor: pointer;
+  font-size: 18px;
+  padding: 8px;
+  margin: 0 4px;
+  transition: transform 0.2s ease, filter 0.2s ease;
+}
+
+.btn-editar:hover {
+  transform: scale(1.2);
+  filter: drop-shadow(0 0 5px rgba(102, 126, 234, 0.5));
+}
+
+.btn-eliminar:hover {
+  transform: scale(1.2);
+  filter: drop-shadow(0 0 5px rgba(255, 107, 107, 0.5));
+}
+
+[matTooltip] {
+  cursor: pointer;
+}
